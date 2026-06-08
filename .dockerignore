@@ -1,0 +1,56 @@
+# Version control
+.git
+.gitignore
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.xml
+
+# Development tools
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets — never bake into image
+.env
+
+# ChromaDB — mounted as a volume in docker-compose; exclude from image layer
+data/chroma_db/
+
+# Docs (not needed at runtime)
+docs/
+*.md
+!README.md
+
+# Benchmark scripts (not needed at runtime)
+benchmarks/
+
+# Test suite (not needed at runtime)
+tests/

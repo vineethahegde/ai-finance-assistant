@@ -1,0 +1,134 @@
+{
+  "_description": "Sample portfolio inputs for testing the Portfolio Analysis tab and portfolio_agent. Each entry has a name, holdings list, and expected analysis characteristics.",
+  "portfolios": [
+    {
+      "id": "port_balanced",
+      "name": "Balanced 60/40",
+      "description": "Classic balanced portfolio — moderate risk",
+      "holdings": [
+        {"ticker": "VTI",  "name": "Vanguard Total Stock Market ETF", "allocation": 40.0},
+        {"ticker": "VXUS", "name": "Vanguard Total International ETF", "allocation": 20.0},
+        {"ticker": "BND",  "name": "Vanguard Total Bond Market ETF",  "allocation": 30.0},
+        {"ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected", "allocation": 10.0}
+      ],
+      "expected_characteristics": {
+        "is_diversified": true,
+        "equity_pct": 60.0,
+        "bond_pct": 40.0,
+        "us_equity_pct": 40.0,
+        "international_equity_pct": 20.0
+      }
+    },
+    {
+      "id": "port_tech_heavy",
+      "name": "Tech-Concentrated",
+      "description": "Concentrated tech portfolio — high concentration risk",
+      "holdings": [
+        {"ticker": "AAPL", "name": "Apple Inc.",           "allocation": 35.0},
+        {"ticker": "MSFT", "name": "Microsoft Corporation", "allocation": 30.0},
+        {"ticker": "NVDA", "name": "NVIDIA Corporation",   "allocation": 25.0},
+        {"ticker": "GOOGL","name": "Alphabet Inc.",         "allocation": 10.0}
+      ],
+      "expected_characteristics": {
+        "is_diversified": false,
+        "concentration_warning": true,
+        "dominant_sector": "Technology"
+      }
+    },
+    {
+      "id": "port_retirement",
+      "name": "Pre-Retirement Conservative",
+      "description": "Conservative portfolio suitable for someone 5 years from retirement",
+      "holdings": [
+        {"ticker": "BND",  "name": "Vanguard Total Bond Market ETF",  "allocation": 50.0},
+        {"ticker": "VTI",  "name": "Vanguard Total Stock Market ETF", "allocation": 30.0},
+        {"ticker": "VTIP", "name": "Vanguard TIPS ETF",               "allocation": 10.0},
+        {"ticker": "VIG",  "name": "Vanguard Dividend Appreciation",  "allocation": 10.0}
+      ],
+      "expected_characteristics": {
+        "is_diversified": true,
+        "equity_pct": 40.0,
+        "bond_pct": 60.0,
+        "risk_level": "conservative"
+      }
+    },
+    {
+      "id": "port_aggressive_growth",
+      "name": "Aggressive Growth",
+      "description": "High-risk growth portfolio for long time horizon investors",
+      "holdings": [
+        {"ticker": "QQQ",  "name": "Invesco QQQ (Nasdaq-100 ETF)",    "allocation": 40.0},
+        {"ticker": "VWO",  "name": "Vanguard Emerging Markets ETF",   "allocation": 20.0},
+        {"ticker": "ARKK", "name": "ARK Innovation ETF",              "allocation": 20.0},
+        {"ticker": "TSLA", "name": "Tesla Inc.",                      "allocation": 10.0},
+        {"ticker": "NVDA", "name": "NVIDIA Corporation",              "allocation": 10.0}
+      ],
+      "expected_characteristics": {
+        "is_diversified": false,
+        "risk_level": "aggressive",
+        "concentration_warning": true
+      }
+    },
+    {
+      "id": "port_single_stock",
+      "name": "Single Stock (Edge Case)",
+      "description": "100% in one stock — tests extreme concentration warning",
+      "holdings": [
+        {"ticker": "AAPL", "name": "Apple Inc.", "allocation": 100.0}
+      ],
+      "expected_characteristics": {
+        "is_diversified": false,
+        "concentration_warning": true,
+        "risk_level": "very_high"
+      }
+    },
+    {
+      "id": "port_invalid_weights",
+      "name": "Invalid Weights (Error Case)",
+      "description": "Weights do not sum to 100 — tests input validation",
+      "holdings": [
+        {"ticker": "AAPL", "name": "Apple Inc.", "allocation": 60.0},
+        {"ticker": "BND",  "name": "Vanguard Bond", "allocation": 20.0}
+      ],
+      "expected_characteristics": {
+        "total_allocation": 80.0,
+        "is_valid": false
+      }
+    }
+  ],
+  "goal_planner_inputs": [
+    {
+      "id": "goal_retirement_moderate",
+      "goal_type": "Retirement",
+      "target_amount": 1000000,
+      "current_savings": 50000,
+      "monthly_contribution": 1500,
+      "timeline_years": 25,
+      "risk_profile": "moderate",
+      "expected_annual_return_pct": 7.0,
+      "expected_final_value_approx": 1250000
+    },
+    {
+      "id": "goal_house_conservative",
+      "goal_type": "Home Purchase",
+      "target_amount": 80000,
+      "current_savings": 20000,
+      "monthly_contribution": 1000,
+      "timeline_years": 5,
+      "risk_profile": "conservative",
+      "expected_annual_return_pct": 5.0,
+      "expected_final_value_approx": 88000
+    },
+    {
+      "id": "goal_emergency_fund",
+      "goal_type": "Emergency Fund",
+      "target_amount": 30000,
+      "current_savings": 5000,
+      "monthly_contribution": 500,
+      "timeline_years": 4,
+      "risk_profile": "conservative",
+      "expected_annual_return_pct": 4.5,
+      "expected_final_value_approx": 32000
+    }
+  ]
+}

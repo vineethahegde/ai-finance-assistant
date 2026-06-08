@@ -1,0 +1,176 @@
+{
+  "_description": "Realistic mock yFinance response payloads used in unit/integration tests. Avoids real network calls during the test suite.",
+  "AAPL": {
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "current_price": 175.50,
+    "price_change_1d": 2.30,
+    "price_change_pct_1d": 1.33,
+    "market_cap": 2750000000000,
+    "pe_ratio": 28.4,
+    "forward_pe": 26.1,
+    "price_to_book": 44.2,
+    "beta": 1.19,
+    "dividend_yield": 0.0055,
+    "eps": 6.17,
+    "week_52_high": 199.62,
+    "week_52_low": 124.17,
+    "volume": 52300000,
+    "avg_volume": 58100000,
+    "history_1m": [
+      {"date": "2026-04-07", "open": 163.20, "high": 165.80, "low": 162.50, "close": 165.10, "volume": 68000000},
+      {"date": "2026-04-08", "open": 165.00, "high": 168.30, "low": 164.70, "close": 167.90, "volume": 55000000},
+      {"date": "2026-04-09", "open": 167.50, "high": 170.20, "low": 166.80, "close": 169.40, "volume": 61000000},
+      {"date": "2026-04-10", "open": 169.00, "high": 171.50, "low": 168.20, "close": 170.80, "volume": 49000000},
+      {"date": "2026-04-14", "open": 170.50, "high": 173.00, "low": 169.80, "close": 172.30, "volume": 53000000},
+      {"date": "2026-04-15", "open": 172.00, "high": 174.80, "low": 171.40, "close": 174.20, "volume": 57000000},
+      {"date": "2026-04-16", "open": 174.00, "high": 176.30, "low": 173.50, "close": 175.50, "volume": 52000000}
+    ],
+    "news": [
+      {
+        "title": "Apple Reports Record Q2 Revenue, Services Growth Accelerates",
+        "publisher": "Reuters",
+        "link": "https://reuters.com/technology/apple-q2-2026",
+        "published_at": "2026-05-01T14:30:00Z"
+      },
+      {
+        "title": "Apple Vision Pro Sales Exceed Expectations in Q2",
+        "publisher": "Bloomberg",
+        "link": "https://bloomberg.com/apple-vision-pro-sales",
+        "published_at": "2026-04-29T09:15:00Z"
+      },
+      {
+        "title": "Analyst Raises Apple Price Target to $220 on AI Integration Plans",
+        "publisher": "CNBC",
+        "link": "https://cnbc.com/apple-price-target-2026",
+        "published_at": "2026-04-25T11:00:00Z"
+      }
+    ],
+    "error": null
+  },
+  "NVDA": {
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "current_price": 875.20,
+    "price_change_1d": 18.60,
+    "price_change_pct_1d": 2.17,
+    "market_cap": 2140000000000,
+    "pe_ratio": 68.3,
+    "forward_pe": 42.5,
+    "price_to_book": 38.7,
+    "beta": 1.68,
+    "dividend_yield": 0.0004,
+    "eps": 12.81,
+    "week_52_high": 974.00,
+    "week_52_low": 392.30,
+    "volume": 41500000,
+    "avg_volume": 45200000,
+    "history_1m": [
+      {"date": "2026-04-07", "open": 812.00, "high": 830.50, "low": 808.20, "close": 825.60, "volume": 48000000},
+      {"date": "2026-04-08", "open": 825.00, "high": 845.30, "low": 820.10, "close": 840.80, "volume": 52000000},
+      {"date": "2026-04-09", "open": 840.50, "high": 858.00, "low": 836.40, "close": 854.20, "volume": 44000000},
+      {"date": "2026-04-10", "open": 853.00, "high": 865.70, "low": 848.30, "close": 862.40, "volume": 39000000},
+      {"date": "2026-04-14", "open": 862.00, "high": 878.50, "low": 857.80, "close": 875.20, "volume": 41000000}
+    ],
+    "news": [
+      {
+        "title": "NVIDIA Dominates AI Chip Market with 80% Share, CEO Says Demand Remains Strong",
+        "publisher": "Reuters",
+        "link": "https://reuters.com/nvidia-ai-chip-2026",
+        "published_at": "2026-05-10T16:00:00Z"
+      },
+      {
+        "title": "NVIDIA's Blackwell Architecture Powers Next Wave of Data Center Buildout",
+        "publisher": "The Verge",
+        "link": "https://theverge.com/nvidia-blackwell-2026",
+        "published_at": "2026-05-05T10:30:00Z"
+      }
+    ],
+    "error": null
+  },
+  "TSLA": {
+    "ticker": "TSLA",
+    "company_name": "Tesla, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "current_price": 183.40,
+    "price_change_1d": -4.20,
+    "price_change_pct_1d": -2.24,
+    "market_cap": 585000000000,
+    "pe_ratio": 52.1,
+    "forward_pe": 41.8,
+    "price_to_book": 9.3,
+    "beta": 2.12,
+    "dividend_yield": 0.0,
+    "eps": 3.52,
+    "week_52_high": 299.29,
+    "week_52_low": 138.80,
+    "volume": 112000000,
+    "avg_volume": 118000000,
+    "history_1m": [
+      {"date": "2026-04-07", "open": 195.00, "high": 198.30, "low": 192.10, "close": 196.20, "volume": 125000000},
+      {"date": "2026-04-08", "open": 195.80, "high": 197.50, "low": 190.30, "close": 191.60, "volume": 131000000},
+      {"date": "2026-04-09", "open": 191.00, "high": 193.80, "low": 186.50, "close": 188.30, "volume": 140000000},
+      {"date": "2026-04-10", "open": 188.00, "high": 189.90, "low": 182.60, "close": 183.40, "volume": 112000000}
+    ],
+    "news": [
+      {
+        "title": "Tesla Q1 Deliveries Miss Estimates; Shares Fall Pre-Market",
+        "publisher": "Wall Street Journal",
+        "link": "https://wsj.com/tesla-q1-deliveries-2026",
+        "published_at": "2026-04-03T06:00:00Z"
+      },
+      {
+        "title": "Tesla Cuts Model 3 Price in Europe Amid Competition from BYD",
+        "publisher": "Reuters",
+        "link": "https://reuters.com/tesla-price-cut-europe",
+        "published_at": "2026-04-01T12:00:00Z"
+      }
+    ],
+    "error": null
+  },
+  "SPY": {
+    "ticker": "SPY",
+    "company_name": "SPDR S&P 500 ETF Trust",
+    "sector": "ETF",
+    "industry": "Large Blend",
+    "current_price": 518.75,
+    "price_change_1d": 3.15,
+    "price_change_pct_1d": 0.61,
+    "market_cap": null,
+    "pe_ratio": 22.8,
+    "forward_pe": 21.2,
+    "price_to_book": null,
+    "beta": 1.0,
+    "dividend_yield": 0.0131,
+    "eps": null,
+    "week_52_high": 543.00,
+    "week_52_low": 425.50,
+    "volume": 85000000,
+    "avg_volume": 78000000,
+    "history_1m": [
+      {"date": "2026-04-07", "open": 505.20, "high": 508.60, "low": 503.80, "close": 507.30, "volume": 82000000},
+      {"date": "2026-04-08", "open": 507.00, "high": 511.40, "low": 506.20, "close": 510.50, "volume": 74000000},
+      {"date": "2026-04-14", "open": 514.80, "high": 519.30, "low": 514.10, "close": 518.75, "volume": 85000000}
+    ],
+    "news": [
+      {
+        "title": "S&P 500 Hits New Record as Inflation Data Comes in Below Expectations",
+        "publisher": "MarketWatch",
+        "link": "https://marketwatch.com/sp500-record-2026",
+        "published_at": "2026-05-14T15:30:00Z"
+      }
+    ],
+    "error": null
+  },
+  "_error_response": {
+    "ticker": "INVALID",
+    "company_name": null,
+    "current_price": null,
+    "error": "Could not resolve ticker symbol or company name: INVALID"
+  }
+}

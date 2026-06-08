@@ -1,0 +1,61 @@
+app:
+  name: "AI Finance Assistant"
+  version: "1.0.0"
+  description: "Multi-agent AI system for financial education, portfolio analysis, and market insights"
+
+llm:
+  model: "claude-sonnet-4-5"
+  max_tokens: 4096
+  temperature: 0.3
+
+rag:
+  collection_name: "finance_knowledge_base"
+  persist_directory: "./data/chroma_db"
+  knowledge_base_dir: "./data/knowledge_base"
+  chunk_size: 500
+  chunk_overlap: 50
+  top_k: 5
+  embedding_model: "all-MiniLM-L6-v2"
+
+market_data:
+  cache_ttl_seconds: 300
+  max_retries: 3
+  retry_delay_seconds: 2
+
+guardrails:
+  max_input_length: 1000
+  min_input_length: 3
+  blocked_categories:
+    - "illegal"
+    - "fraud"
+    - "manipulation"
+  disclaimer: |
+    ⚠️ Disclaimer: This assistant provides financial education only and does not
+    constitute professional financial advice. Always consult a licensed financial
+    advisor before making investment decisions.
+
+agents:
+  router:
+    max_agents_per_query: 3
+  education:
+    use_rag: true
+  portfolio:
+    use_rag: false
+  market:
+    use_rag: false
+  planning:
+    use_rag: true
+  news:
+    use_rag: false
+  tax:
+    use_rag: true
+
+workflow:
+  max_iterations: 10
+  timeout_seconds: 60
+
+ui:
+  page_title: "AI Finance Assistant"
+  page_icon: "💰"
+  layout: "wide"
+  chat_max_history: 50

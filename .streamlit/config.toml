@@ -1,0 +1,6 @@
+[server]
+# Disable file watcher to prevent transformers/torchvision warning noise
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
