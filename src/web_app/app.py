@@ -23,6 +23,20 @@ from src.workflow.state import FinanceState
 settings = get_settings()
 logger = get_logger(__name__)
 
+
+@st.cache_resource(show_spinner="Building knowledge base (first run only)…")
+def _init_rag() -> None:
+    """Build ChromaDB index on first startup. Cached so it only runs once per process."""
+    try:
+        from src.rag.ingest import get_or_build_collection
+        collection = get_or_build_collection()
+        logger.info("ChromaDB ready — %d chunks indexed.", collection.count())
+    except Exception as exc:
+        logger.warning("RAG initialization failed (app will work without it): %s", exc)
+
+
+_init_rag()
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Page config
 # ─────────────────────────────────────────────────────────────────────────────
